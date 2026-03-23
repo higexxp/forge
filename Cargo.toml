@@ -1,0 +1,17 @@
+[package]
+name = "forge"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ratatui = "0.29"
+crossterm = "0.28"
+sysinfo = "0.33"
+portable-pty = "0.8"
+vt100 = "0.15"
+tokio = { version = "1", features = ["rt", "time", "net", "io-util", "macros"] }
+aws-config = "1"
+aws-sdk-ec2 = "1"
+aws-sdk-cloudwatch = "1"
+aws-sdk-s3 = "1"
+chrono = "0.4"
